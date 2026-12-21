@@ -1,4 +1,4 @@
-# Cover Studio V2.0
+# Cover Studio V2.1
 
 A static, client-side cover generator with four templates, local photo processing,
 1080 × 1440 PNG export, saved text settings, and optional offline PWA support.
@@ -29,3 +29,7 @@ The included demo image is AI-generated. Replace sample sports metrics with actu
 Use JPG or PNG if HEIC decoding fails. Native sharing depends on browser support;
 the exported image preview provides a long-press saving fallback.
 Fonts use system fallbacks. iOS installation and sharing require device testing.
+
+## V2.1
+
+Mobile typography, template tabs, collapsible advanced settings, photo drag/pinch, and fixed export controls. Replace index.html and sw.js in the existing repository. Reopen the app after the new service worker activates.
