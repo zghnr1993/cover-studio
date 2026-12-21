@@ -11,3 +11,6 @@ Explicit per-template typography defaults, legacy blank-value migration, and ref
 
 ## V2.2.2
 Larger cover typography and stronger weights for all four templates. Legacy settings matching previous defaults are migrated; other custom values are retained. Reset restores the new defaults.
+
+## V2.2.3
+Restore startup defaults, load the bundled demo image, and constrain mobile preview and editor scrolling.
