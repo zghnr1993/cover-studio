@@ -17,3 +17,6 @@ Restore startup defaults, load the bundled demo image, and constrain mobile prev
 
 ## Parenting cover styles
 Select Story, Documentary or Cinema under the Text tab. Existing custom titles and saved works are retained; the former default parenting brand is migrated on load. Story is the default for configurations without a style.
+
+## V2.2.5
+Story layout follows the reference: combined header, white first title line, angled accent second line, and bottom-right sticker. Use a newline to separate title lines. Existing storage keys remain unchanged.
