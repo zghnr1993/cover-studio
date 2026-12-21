@@ -12,5 +12,8 @@ Explicit per-template typography defaults, legacy blank-value migration, and ref
 ## V2.2.2
 Larger cover typography and stronger weights for all four templates. Legacy settings matching previous defaults are migrated; other custom values are retained. Reset restores the new defaults.
 
-## V2.2.3
+## V2.2.4
 Restore startup defaults, load the bundled demo image, and constrain mobile preview and editor scrolling.
+
+## Parenting cover styles
+Select Story, Documentary or Cinema under the Text tab. Existing custom titles and saved works are retained; the former default parenting brand is migrated on load. Story is the default for configurations without a style.
